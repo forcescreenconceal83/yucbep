@@ -1,0 +1,6 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+pywin32>=306
+pywinauto>=0.6.9
+Pillow>=10.0
+winocr>=0.0.15
+pyinstaller>=6.0
